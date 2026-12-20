@@ -85,3 +85,7 @@ GitHub: [@bytevance18](https://github.com/bytevance18)
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=bytevance18/personal-notes-manager&type=date&legend=top-left)](https://www.star-history.com/?repos=bytevance18%2Fpersonal-notes-manager&type=date&legend=top-left)
