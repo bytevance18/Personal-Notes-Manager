@@ -1026,7 +1026,7 @@ class NotesApp(ctk.CTk):
         self.warning_description.pack(pady=(8,15))
 
         self.confirm_button = ctk.CTkButton(self.clear_warning_frame,text="Clear All Notes 🗑️",width=220,height=42,font=self.fonts["button"],
-                                            fg_color="#FB1153",hover_color="#E06C85",text_color=self.colors["on_accent"],corner_radius=10,
+                                            fg_color=self.colors["text"],hover_color="#E06C85",text_color=self.colors["on_accent"],corner_radius=10,
                                             command=self.confirm_clear_notes)
         self.confirm_button.pack(pady=(5,20))
 
