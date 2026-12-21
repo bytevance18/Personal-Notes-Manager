@@ -477,7 +477,7 @@ class NotesApp(ctk.CTk):
 
         self.hero_heading = ctk.CTkLabel(self.hero_frame,text="Your thoughts,\n organised.",
                                          font=self.fonts["hero_title"],text_color=self.colors["accent"])
-        self.hero_heading.pack(anchor="center",padx=20,pady=(15,8))
+        self.hero_heading.pack(anchor="center",padx=20,pady=(25,8))
 
         self.hero_sub_heading = ctk.CTkLabel(self.hero_frame,text="Capture your ideas and keep your thoughts in one place.",
                                              font=self.fonts["body"],text_color=self.colors["muted"],
